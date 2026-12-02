@@ -105,7 +105,7 @@ importers:
         version: 2.2.0(react@19.3.1)
       '@inboxsdk/core':
         specifier: ^2.2.0
-        version: 2.2.33(kefir@3.8.8)
+        version: 2.2.35(kefir@3.8.8)
       '@json2csv/node':
         specifier: ^7.0.8
         version: 7.0.8
@@ -2671,8 +2671,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@inboxsdk/core@2.2.33':
-    resolution: {integrity: sha512-g7nnqxmoHI9/irHPpmIQqsH1euYY2V600rt4H/1DgXYo4tGf89JXNSxHlBm0EXWdDL2HbGbGXx97DJcIdYJLeQ==}
+  '@inboxsdk/core@2.2.35':
+    resolution: {integrity: sha512-bFrD7gRZ9yxZtGVxB2ANgreWfNNxti5dhJ+QvOnOmxBABiZ/UPKepDNfHPHx2w1FPqH8o2nRXhHJitBSS/4BfQ==}
 
   '@inquirer/ansi@2.0.10':
     resolution: {integrity: sha512-dwrc+1aqVZpHNkNDswXGtn1typ+Pxpo5FHZRyBw1le7onEJUkPUkYOY1FIFC1LvFMYUqqLuWBwElhAmencL7MQ==}
@@ -17742,7 +17742,7 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@inboxsdk/core@2.2.33(kefir@3.8.8)':
+  '@inboxsdk/core@2.2.35(kefir@3.8.8)':
     dependencies:
       '@babel/runtime': 7.29.16
       '@types/kefir': 3.8.11
