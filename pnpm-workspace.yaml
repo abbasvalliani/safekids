@@ -17,7 +17,7 @@ overrides:
   'protobufjs@7': 7.6.6
   'proxy-addr@2': 2.0.8
   'source-map-js@1': 1.2.2
-  'tar@7': 7.5.22
+  'tar@7': 8.0.2
   'underscore@1': 1.13.8
   'validator@13': 13.15.35
   # Targeted transitive fixes: lowest patched version within the same major.
@@ -167,3 +167,5 @@ minimumReleaseAgeExclude:
   - minimatch@11.0.8
   # Renovate security update: node-forge@1.4.4
   - node-forge@1.4.4
+  # Renovate security update: tar@8.0.2
+  - tar@8.0.2
