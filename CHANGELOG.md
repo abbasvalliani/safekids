@@ -1,5 +1,24 @@
 # Changelog
 
+## [1.3.65](https://github.com/abbasvalliani/safekids/compare/1.3.64...1.3.65) (2026-12-03)
+
+### Dependencies
+
+* chore(deps): update security fixes to v14.0.6 [security] (#386) ([cf9364f](https://github.com/abbasvalliani/safekids/commit/cf9364f0458a612255a4387bd4ea8a60fe4c9c7a))
+* fix(deps): update security fixes [security] (#389) ([231201e](https://github.com/abbasvalliani/safekids/commit/231201e03fde61a667808c0b2313722532a3ca14))
+* chore(deps): update security fixes to v8 [security] (#390) ([5a7ee3a](https://github.com/abbasvalliani/safekids/commit/5a7ee3a7dbd1cb2d371a4e1fa87ad7e5efc0103b))
+* chore(deps): update babel monorepo (#391) ([e3b6c40](https://github.com/abbasvalliani/safekids/commit/e3b6c4009d725db8fa76c610d6ae049077bd0a01))
+* chore(deps): update dependency @inboxsdk/core to v2.2.35 (#395) ([d9a1231](https://github.com/abbasvalliani/safekids/commit/d9a1231b45214a3b059ce7d7bb623421ab814b84))
+* chore(deps): update dependency @module-federation/dts-plugin>ws to v8.23.1 (#351) ([246c16b](https://github.com/abbasvalliani/safekids/commit/246c16b4f2d7aa3546e760b83ae7de7814aefd39))
+* chore(deps): update dependency @types/node to v24.19.4 (#397) ([adf5b8c](https://github.com/abbasvalliani/safekids/commit/adf5b8c71121e4d0888db06afa3f4aeeb3eac3a1))
+* chore(deps): update dependency @types/react to v19.3.3 (#398) ([9fc6a7f](https://github.com/abbasvalliani/safekids/commit/9fc6a7f3ba00235b5701da6410b1157315f880d3))
+* chore(deps): update dependency brace-expansion@1 to v1.1.22 (#399) ([dfc17e5](https://github.com/abbasvalliani/safekids/commit/dfc17e5dca05177a0c4dfebb1b7ce2be6af4024b))
+* chore(deps): update dependency brace-expansion@2 to v2.1.8 (#400) ([6eb9b66](https://github.com/abbasvalliani/safekids/commit/6eb9b664a0aee36ef6e1173cba1bcf8bfd538b7c))
+* chore(deps): update dependency dotenv to v18.0.10 (#401) ([3a739ab](https://github.com/abbasvalliani/safekids/commit/3a739ab4931a0c10c5e995e7aed16792b474c61a))
+* chore(deps): update dependency eslint-config-next to v16.4.6 (#402) ([99d902f](https://github.com/abbasvalliani/safekids/commit/99d902fcb70fe9670412763d3d495c4ad9998ec2))
+* chore(deps): update dependency eslint-config-prettier to v10.1.9 (#403) ([c12cff2](https://github.com/abbasvalliani/safekids/commit/c12cff2b3c33bbcd13d3a27f8e9ebe85429f51b6))
+* chore(deps): update dependency fast-uri@>=4 <4.2.3 to v4.2.4 (#404) ([74d9493](https://github.com/abbasvalliani/safekids/commit/74d9493be6c37523a52468d25467f331b5d936b6))
+
 ## [1.3.64](https://github.com/abbasvalliani/safekids/compare/1.3.63...1.3.64) (2026-11-11)
 
 ### Dependencies
