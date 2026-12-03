@@ -266,7 +266,7 @@
     "dotenv-cli": "11.0.0",
     "esbuild": "0.25.12",
     "eslint": "10.13.0",
-    "eslint-config-next": "16.4.5",
+    "eslint-config-next": "16.4.6",
     "eslint-config-prettier": "10.1.8",
     "eslint-plugin-cypress": "7.0.3",
     "eslint-plugin-import": "2.32.0",
