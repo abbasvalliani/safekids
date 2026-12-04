@@ -393,7 +393,7 @@ importers:
         version: 1.0.0
       password-validator:
         specifier: ^5.3.0
-        version: 5.3.0
+        version: 5.3.1
       path:
         specifier: ^0.12.7
         version: 0.12.7
@@ -11937,8 +11937,8 @@ packages:
     resolution: {integrity: sha512-cPLl+qZpSc+ireUvt+IzqbED1cHHkDoVYMo30jbJIdOOjQ1MQYZBPiNvmi8UM6lJuOpTPXJGZQk0DtC4y61MYQ==}
     engines: {node: '>= 0.4.0'}
 
-  password-validator@5.3.0:
-    resolution: {integrity: sha512-Q+bSEM5pjokZqzWGoQaoylkeWeH4+9uMYlVImiPD0EOJClQ2RPBhrJ5h0OjhMKtwOmu5rRcLaTZo5Gk9RBl0ig==}
+  password-validator@5.3.1:
+    resolution: {integrity: sha512-ZZcZZPyzoLJpAAwiRWzTg02asECCESskJJF4tVGUQOeXPYp3Hk79aDn31cq2e8Yt2UV4F49PzzJxTJFOlwt3jA==}
     engines: {node: '>=8.10.0'}
 
   path-exists@3.0.0:
@@ -28998,7 +28998,7 @@ snapshots:
       pause: 0.0.1
       utils-merge: 1.0.1
 
-  password-validator@5.3.0: {}
+  password-validator@5.3.1: {}
 
   path-exists@3.0.0: {}
 
