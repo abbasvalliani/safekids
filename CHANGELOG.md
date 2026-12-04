@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.3.66](https://github.com/abbasvalliani/safekids/compare/1.3.65...1.3.66) (2026-12-04)
+
+### Dependencies
+
+* chore(deps): update dependency glob@>=9 <14.0.2 to v14.0.7 (#405) ([9079940](https://github.com/abbasvalliani/safekids/commit/90799408f14a0669c60dbc370f17e212e1d2e418))
+* chore(deps): update dependency google-auth-library to v11.3.4 (#407) ([71c5413](https://github.com/abbasvalliani/safekids/commit/71c5413f5e7c3aa6254f3b240e2d6fd69860388e))
+* chore(deps): update dependency jsonc-eslint-parser to v3.3.2 (#408) ([44b279d](https://github.com/abbasvalliani/safekids/commit/44b279d1b94422166ead5eb1803428f1fa48973d))
+* chore(deps): update dependency minimatch@>=4 <11.0.1 to v11.0.10 (#409) ([07c199d](https://github.com/abbasvalliani/safekids/commit/07c199d2a6a6e7e558046a3db6f6931c7ed8c151))
+* chore(deps): update dependency password-validator to v5.3.1 (#410) ([f5a213a](https://github.com/abbasvalliani/safekids/commit/f5a213a1cf5ff8247cbea44a0a87c90434247a23))
+
 ## [1.3.65](https://github.com/abbasvalliani/safekids/compare/1.3.64...1.3.65) (2026-12-03)
 
 ### Dependencies
