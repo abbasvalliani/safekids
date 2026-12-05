@@ -28142,7 +28142,7 @@ snapshots:
 
   minimatch3-compat@file:tools/compat/minimatch3:
     dependencies:
-      minimatch: 11.0.8
+      minimatch: 11.0.10
 
   minimatch@11.0.10:
     dependencies:

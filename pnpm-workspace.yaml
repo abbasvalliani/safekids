@@ -163,8 +163,8 @@ minimumReleaseAgeExclude:
   - glob@14.0.6
   # Renovate security update: ws@8.23.0
   - ws@8.23.0
-  # Renovate security update: minimatch@11.0.8
-  - minimatch@11.0.8
+  # Renovate security update: minimatch@11.0.8 || 11.0.10
+  - minimatch@11.0.8 || 11.0.10
   # Renovate security update: node-forge@1.4.4
   - node-forge@1.4.4
   # Renovate security update: tar@8.0.2
