@@ -402,7 +402,7 @@ importers:
         version: 2.3.4
       postmark:
         specifier: ^5.1.0
-        version: 5.1.0
+        version: 5.1.1
       queue:
         specifier: ^7.0.0
         version: 7.0.0
@@ -12512,8 +12512,8 @@ packages:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
-  postmark@5.1.0:
-    resolution: {integrity: sha512-8lj2Fu94pL3fzx9Sy599opqpK4Z/0/1xCHZS8tbGBnqSS5rAcXtcHQ+TI0Jc4VwlBWma1Ug0Qm98FEe+v94BIQ==}
+  postmark@5.1.1:
+    resolution: {integrity: sha512-/ayNIDRbxHxM9CQvPhWmC5KOX17AO/TU7/4LJTtzZ3EcRI/Si54/mSB9BV1yKNFpu9AQWkbngx+9G4fW5ZwbdA==}
     engines: {node: '>=18.0.0'}
 
   powershell-utils@0.2.1:
@@ -29525,7 +29525,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.2
 
-  postmark@5.1.0: {}
+  postmark@5.1.1: {}
 
   powershell-utils@0.2.1: {}
 
