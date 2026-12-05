@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.3.67](https://github.com/abbasvalliani/safekids/compare/1.3.66...1.3.67) (2026-12-05)
+
+### Dependencies
+
+* chore(deps): update dependency postcss to v8.5.34 (#411) ([0643969](https://github.com/abbasvalliani/safekids/commit/0643969ccf5ee413cb2dfd9df5d919c942e955fd))
+* chore(deps): update dependency postcss-selector-parser@>=6 <6.1.5 to v6.1.6 (#412) ([c6cbadd](https://github.com/abbasvalliani/safekids/commit/c6cbaddaa5049a7ceb72e2379dc6a31a14d54901))
+* fix(deps): update security fixes to v11.0.10 [security] (#413) ([5cdb6ae](https://github.com/abbasvalliani/safekids/commit/5cdb6aeb12550b1e41cd8bb885b9bbc2fc5ec468))
+* chore(deps): update dependency postcss@8 to v8.5.34 (#414) ([6fd154d](https://github.com/abbasvalliani/safekids/commit/6fd154d37082c9424c934e6812c2546e6d9a0fc8))
+* chore(deps): update dependency postmark to v5.1.1 (#415) ([9d7d80f](https://github.com/abbasvalliani/safekids/commit/9d7d80fd8cc9f2e69b23b615857ca85539c29c49))
+* chore(deps): update dependency puppeteer-core>ws to v8.23.1 (#416) ([4bd5d3a](https://github.com/abbasvalliani/safekids/commit/4bd5d3a84dd7d2457ee89fcd5e20e17c8f49d758))
+
 ## [1.3.66](https://github.com/abbasvalliani/safekids/compare/1.3.65...1.3.66) (2026-12-04)
 
 ### Dependencies
