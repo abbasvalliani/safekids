@@ -58,7 +58,7 @@ overrides:
   # lowest patched version in the same major.
   'undici@>=7 <7.30.1': 7.30.2
   # socks 2.8.10 moves to the patched ip-address 10.
-  'socks@>=2 <2.8.10': 2.8.10
+  'socks@>=2 <2.8.10': 2.8.11
   # uuid < 11.1.1 (sequelize 6, @sequelize/core alpha, reduxed-chrome-storage,
   # xcode): only v1/v4 are used, unchanged in 11, which still ships CommonJS.
   'uuid@>=7 <11.1.1': 11.1.1
