@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.3.68](https://github.com/abbasvalliani/safekids/compare/1.3.67...1.3.68) (2026-12-06)
+
+### Dependencies
+
+* chore(deps): update dependency release-it to v21.1.3 (#417) ([a4548c7](https://github.com/abbasvalliani/safekids/commit/a4548c7de7903aa317d81993a2ede957bbe16370))
+* chore(deps): update babel monorepo to v7.29.17 (#418) ([32b6bfe](https://github.com/abbasvalliani/safekids/commit/32b6bfe07e7181ce07a2b1f058ae8c74a7ae9532))
+* chore(deps): update dependency node-html-parser to v9.0.10 (#419) ([33cfdf6](https://github.com/abbasvalliani/safekids/commit/33cfdf66cf17e4782a951f168567137f48a5e975))
+* chore(deps): update dependency sbd>sanitize-html to v2.18.2 (#420) ([4e503b4](https://github.com/abbasvalliani/safekids/commit/4e503b48f5bb7019d192c0d1b13ff7724c78a8e5))
+* chore(deps): update dependency socks@>=2 <2.8.10 to v2.8.11 (#421) ([5e42384](https://github.com/abbasvalliani/safekids/commit/5e4238407065874a811d1558a05a8b8641c19b80))
+* chore(deps): update dependency source-map-js@1 to v1.2.4 (#422) ([29ceab7](https://github.com/abbasvalliani/safekids/commit/29ceab75e6ec953c2ece5bf6b5d86ae47f159c53))
+
 ## [1.3.67](https://github.com/abbasvalliani/safekids/compare/1.3.66...1.3.67) (2026-12-05)
 
 ### Dependencies
