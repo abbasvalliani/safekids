@@ -47,7 +47,7 @@ overrides:
   'yaml@>=1 <1.10.3': 1.10.3
   # sbd pins an old sanitize-html; the latest needs ESM-only htmlparser2 12,
   # which jest 30 loads through require(esm) on Node >= 24.9.
-  'sbd>sanitize-html': 2.18.1
+  'sbd>sanitize-html': 2.18.2
   # Security fixes younger than the 2-week update rule (still past the 3-day policy):
   # lowest patched version in the same major.
   'body-parser@>=2 <2.4.0': 2.4.0
