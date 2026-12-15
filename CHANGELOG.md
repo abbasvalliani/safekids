@@ -1,5 +1,34 @@
 # Changelog
 
+## [1.3.69](https://github.com/abbasvalliani/safekids/compare/1.3.68...1.3.69) (2026-12-15)
+
+### Security
+
+* fix(security): nginx 1.30.9 from ghcr; apt upgrade in the api runtime (#445) ([59ff5f9](https://github.com/abbasvalliani/safekids/commit/59ff5f9d81728a8446279f29a4e6af8bc1704d4c))
+
+### Dependencies
+
+* chore(deps): update dependency tailwind-merge to v3.7.3 (#423) ([9702e0c](https://github.com/abbasvalliani/safekids/commit/9702e0c902dfb264617f27dbf45c82e2ef494bea))
+* chore(deps): update docker/dockerfile:1 docker digest to 572cebb (#424) ([8a40fd6](https://github.com/abbasvalliani/safekids/commit/8a40fd67e1666dc07a0b102cc3667c62b6d80695))
+* chore(deps): update dependency tar-fs@>=3 <3.1.1 to v3.1.4 (#425) ([f0471cb](https://github.com/abbasvalliani/safekids/commit/f0471cba19bf94b6ffa33e0212c164fc148314e0))
+* chore(deps): update dependency tar@7 to v8.0.5 (#426) ([feffa30](https://github.com/abbasvalliani/safekids/commit/feffa30b4b3c386068900c8710f483e72fa59832))
+* chore(deps): update dependency undici@>=7 <7.30.1 to v7.30.3 (#427) ([cbffa4a](https://github.com/abbasvalliani/safekids/commit/cbffa4a9620ff0cb55f6785eacf8c67717ea13df))
+* chore(deps): update dependency ws to v8.23.1 (#428) ([ed933a5](https://github.com/abbasvalliani/safekids/commit/ed933a5d794929610992a7cea8536ba4495b142d))
+* fix(deps): update dependency @nestjs/axios to v12.0.2 (#429) ([7e99cbb](https://github.com/abbasvalliani/safekids/commit/7e99cbb6ad8602f2addd00397dbfd8e375d407dd))
+* chore(deps): update dependency serialize-javascript@>=7 <7.1.3 to v7.1.5 (#430) ([9fe67b2](https://github.com/abbasvalliani/safekids/commit/9fe67b2d6b0f7ac84b93d62fd9be8f328f35d742))
+* chore(deps): update dependency undici@>=7 <7.30.1 to v7.30.5 (#431) ([f3094ce](https://github.com/abbasvalliani/safekids/commit/f3094cedeb4f19466757d82a5b6a3de920341ff9))
+* chore(deps): update dependency @swc/core to v1.16.30 (#432) ([fef7669](https://github.com/abbasvalliani/safekids/commit/fef76695bbd4360e9966d8f64515e6dd9f52a1aa))
+* fix(deps): update dependency @nestjs/bullmq to v12.0.2 (#433) ([46cb14c](https://github.com/abbasvalliani/safekids/commit/46cb14c51dcdb39197a54ec1e02d2ae141d8bc60))
+* fix(deps): update dependency @nestjs/cache-manager to v12.0.5 (#434) ([120efda](https://github.com/abbasvalliani/safekids/commit/120efda578d8eec0b1868f51357538cd22a3aca4))
+* fix(deps): update dependency @nestjs/event-emitter to v12.0.3 (#435) ([c9b3e6d](https://github.com/abbasvalliani/safekids/commit/c9b3e6d2fa02e08a44736d9b68dc27a97625cba2))
+* fix(deps): update dependency @nestjs/jwt to v12.0.5 (#436) ([77be382](https://github.com/abbasvalliani/safekids/commit/77be382a8059caab45b8fc1c2b0a8a4e8d0273d6))
+* chore(deps): update dependency node-html-parser to v9.0.12 (#437) ([086ec77](https://github.com/abbasvalliani/safekids/commit/086ec776c14a906ca70ce76acd7132e122494e04))
+* fix(deps): update dependency @nestjs/schedule to v12.0.4 (#438) ([8f5dcce](https://github.com/abbasvalliani/safekids/commit/8f5dcce4efa17733545dd1ec24a559d4eb2f71c0))
+* chore(deps): update dependency node-html-parser to v9.0.14 (#439) ([73e6677](https://github.com/abbasvalliani/safekids/commit/73e66773aa29ffc4f0b405c842c040085c4ecf20))
+* fix(deps): update dependency next to v16.4.6 (#440) ([2a09e35](https://github.com/abbasvalliani/safekids/commit/2a09e350d75a2ca8920eadbad3dd8db2e79bba03))
+* fix(deps): update nx monorepo to v23.3.3 (#441) ([8c4f354](https://github.com/abbasvalliani/safekids/commit/8c4f3541eb1688f64e3cebcfb0e7f3894c6e0821))
+* fix(deps): update react-router monorepo to v7.18.7 (#442) ([60e11fd](https://github.com/abbasvalliani/safekids/commit/60e11fdd859c33c296e7e14531b1cc692065ccd5))
+
 ## [1.3.68](https://github.com/abbasvalliani/safekids/compare/1.3.67...1.3.68) (2026-12-06)
 
 ### Dependencies
