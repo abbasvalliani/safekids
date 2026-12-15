@@ -49,6 +49,12 @@ ENV GIT_TAG=${GIT_TAG}
 ENV NODE_ENV=production
 ENV APP_ENV=production
 
+# Pull in Debian security fixes released since the base image was built. Every
+# rebuild re-runs this, so a release on a refreshed base ships new Debian fixes.
+RUN apt-get update \
+ && apt-get upgrade -y --no-install-recommends \
+ && rm -rf /var/lib/apt/lists/*
+
 # The runtime never installs packages: drop npm/corepack (and their bundled
 # node_modules, a recurring source of CVEs) from the final image.
 RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \

@@ -24,7 +24,8 @@
 //        package.json        only dependency maps (+ packageManager) changed
 //        pnpm-lock.yaml, pnpm-workspace.yaml, uv.lock, requirements*.txt
 //        pyproject.toml      only dependency-spec lines changed (not version/name/…)
-//        Dockerfile*         only image refs changed (FROM, ARG <x>=<ref>@sha256:…, COPY --from=<ref>)
+//        Dockerfile*         only image refs changed (FROM, ARG <x>=<ref>@sha256:…, COPY --from=<ref>,
+//                            the `# syntax=<ref>` parser directive)
 //        .github/workflows/*.yml  only `uses:` lines changed
 //        renovate.json(5) / .github/renovate.json(5)
 //      ANY other commit touching the component's paths blocks its release.
@@ -115,6 +116,7 @@ const classifyUvLock = (a, b) => (a.replace(UV_SELF, '$1$3') === b.replace(UV_SE
 
 function normDockerfile(s) {
   return s.split('\n').map((l) => l
+    .replace(/^(#\s*syntax\s*=\s*)(\S+)\s*$/i, '$1<IMG>')
     .replace(/^(\s*FROM\s+(?:--platform=\S+\s+)?)(\S+)/i, '$1<IMG>')
     .replace(/^(\s*ARG\s+\w+=)(\S+@sha256:[0-9a-f]{64})\s*$/i, '$1<IMG>')
     .replace(/(--from=)(\S*[:@]\S*)/i, '$1<IMG>')).join('\n');

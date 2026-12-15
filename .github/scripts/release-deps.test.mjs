@@ -205,3 +205,16 @@ test('python: dependency-line bump releases; pyproject + uv.lock self version bo
   g.commit(BOT, 'chore(deps): nope');
   assert.equal(status(g.run().out, 'py'), 'BLOCKED');
 });
+
+test('Dockerfile: a `# syntax=` frontend digest bump releases; editing another comment blocks (#444)', () => {
+  const f = fixture();
+  f.write('docker/img.Dockerfile', '# syntax=docker/dockerfile:1@sha256:' + 'd'.repeat(64) + '\n' + f.read('docker/img.Dockerfile'));
+  f.commit(HUMAN, 'add syntax directive');
+  f.g('tag', 'img@0.1.1');
+  f.write('docker/img.Dockerfile', f.read('docker/img.Dockerfile').replace('d'.repeat(64), 'e'.repeat(64)));
+  f.commit(BOT, 'chore(deps): update docker/dockerfile:1 docker digest');
+  assert.equal(status(f.run().out, 'img'), 'RELEASE');
+  f.write('docker/img.Dockerfile', f.read('docker/img.Dockerfile').replace('# syntax=', '# not-syntax='));
+  f.commit(BOT, 'chore(deps): nope');
+  assert.equal(status(f.run().out, 'img'), 'BLOCKED');
+});

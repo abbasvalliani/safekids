@@ -19,7 +19,12 @@ ENV NODE_ENV=production
 RUN pnpm run web
 
 # Non-root nginx (uid/gid 101); scripts/vite-nginx.conf listens on 8080.
-FROM nginxinc/nginx-unprivileged:1.30.6-alpine@sha256:f5116ed4606f3eb015dd4a8e28cb9b351476dc0ad4bc6e9f93b19cec130cdf03 AS deployer
+# ghcr.io/nginx/nginx-unprivileged, not Docker Hub's nginxinc/nginx-unprivileged: upstream stopped
+# publishing to Docker Hub after 1.30.6/1.31.7 (2026-10-19), so Renovate saw no new version there
+# while nginx shipped CVE fixes (1.30.7+). The image pins nginx to an exact version in
+# /etc/apk/world (nginx=1.30.x-rN), so `apk upgrade` below never moves it: an nginx fix
+# needs this base bump (Renovate does it).
+FROM ghcr.io/nginx/nginx-unprivileged:1.30.9-alpine@sha256:4d4a6da0f8f556d28219a23cf9560936a6c340575989adb5446e56847bf74829 AS deployer
 
 USER root
 RUN apk upgrade --no-cache
