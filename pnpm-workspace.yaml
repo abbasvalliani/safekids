@@ -99,6 +99,18 @@ overrides:
   # 25.12.0: from 25.13 on, chromium-bidi (157.x) is published without the
   # provenance earlier releases had (trustPolicy no-downgrade rejects it).
   '@types/puppeteer>puppeteer': 25.12.0
+  # Dependabot batch 2026-12-15 (all via the dev toolchain: execa/foreground-child,
+  # webpack-dev-server, sockjs/faye-websocket). Same major as the locked copy.
+  # cross-spawn < 7.1.1: Windows command/argument injection (GHSA-ghv9-86vm-4v8m,
+  # GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f).
+  'cross-spawn@>=7 <7.1.1': 7.1.2
+  # http-proxy-middleware Upgrade + RST gateway crash (GHSA-hvp5-3mrg-q5hg).
+  'http-proxy-middleware@>=2 <2.0.12': 2.0.12
+  # webpack-dev-middleware path traversal (GHSA-g84c-rxfj-3j2c).
+  'webpack-dev-middleware@>=7 <7.4.6': 7.4.6
+  # websocket-driver < 0.8.3: frame-parsing DoS / memory exhaustion (8 advisories).
+  # sockjs and faye-websocket accept >=0.5.1.
+  'websocket-driver@<0.8.3': 0.8.3
 
 # Every dependency with an install script, reviewed: NONE needs it. Build + unit
 # tests pass with all of them denied, and the Dockerfiles already install with
@@ -155,6 +167,10 @@ trustPolicyExclude:
   - 'tailwind-merge@2.6.0'
   - 'undici-types@6.20.0'
   - 'undici@6.21.0'
+  # 7.x backport of the GHSA-g84c-rxfj-3j2c fix, published by the long-time maintainer
+  # (gitHead 70b3c33 = tag v7.4.6); 8.x moved to trusted publishing. Tarball diff vs
+  # 7.4.5 reviewed: only the getFilenameFromUrl containment check + version.
+  - 'webpack-dev-middleware@7.4.6'
 blockExoticSubdeps: true
 minimumReleaseAgeExclude:
   # Renovate security update: esbuild@0.25.0
