@@ -69,7 +69,7 @@ overrides:
   '@jimp/core>phin': file:./tools/compat/phin2
   '@types/puppeteer>puppeteer': 25.12.0
   cross-spawn@>=7 <7.1.1: 7.1.2
-  http-proxy-middleware@>=2 <2.0.12: 2.0.12
+  http-proxy-middleware@>=2 <2.0.12: 3.0.10
   webpack-dev-middleware@>=7 <7.4.6: 7.4.6
   websocket-driver@<0.8.3: 0.8.3
 
@@ -541,7 +541,7 @@ importers:
         version: 7.2.3(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@5.2.7)(webpack@5.112.2)
       webpack-dev-server:
         specifier: 5.2.7
-        version: 5.2.7(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(webpack-cli@7.2.3)(webpack@5.112.2)
+        version: 5.2.7(supports-color@8.1.1)(webpack-cli@7.2.3)(webpack@5.112.2)
       winston:
         specifier: ^3.19.0
         version: 3.19.0
@@ -611,13 +611,13 @@ importers:
         version: 23.3.3(8b0e2fdc333cb9296ec6d0a1961521c4)
       '@nx/next':
         specifier: 23.3.3
-        version: 23.3.3(cb2b9df55abda4e015da25633a9d9c77)
+        version: 23.3.3(791bea173c9882a5c52768f05a97e16f)
       '@nx/node':
         specifier: 23.3.3
         version: 23.3.3(69d2da1cc40d620095c0abdea61a66f6)
       '@nx/react':
         specifier: 23.3.3
-        version: 23.3.3(c613a001e7342c8c2b88de1a8dd7cf32)
+        version: 23.3.3(750f3fbdffd69c431027199a691f2d4d)
       '@nx/vite':
         specifier: 23.3.3
         version: 23.3.3(13848471a72b8bfb21e441b2be9b02bf)
@@ -9847,17 +9847,8 @@ packages:
     resolution: {integrity: sha512-2NxoveTT58mjYT4n3RPTEfCZGLMbidoO8XEieXfpSYxu+PQJ1qpx4ypwH6N+uF9twBPIvRRgvkvW5HUTYWENig==}
     engines: {node: '>= 20'}
 
-  http-proxy-middleware@2.0.12:
-    resolution: {integrity: sha512-XlshaD1JTph+1Itj2B+m+zrVaMKmdYkE+452U+scHCsQgL2eXpjGliTmHLZi8Ly5/w86IC9ZGrOYTuzTyUMxAg==}
-    engines: {node: '>=12.0.0'}
-    peerDependencies:
-      '@types/express': ^4.17.13
-    peerDependenciesMeta:
-      '@types/express':
-        optional: true
-
-  http-proxy-middleware@3.0.7:
-    resolution: {integrity: sha512-iwbQltVlx8bCrqePUM8C+hllHvdawVhQJaLrj1X7qllkvFQdXFsr16pW/mo9+JDVjN+QO2XUx9jd8SmoFkE5qw==}
+  http-proxy-middleware@3.0.10:
+    resolution: {integrity: sha512-Niw9P+62tB2DuWJ/Vjxn53gAmDrRBM7hku8YRoxMFQu7pAkhITq0Dq9Uw4X/8hnAZ9kHsnDuBXKMzuN2i/RnGw==}
     engines: {node: ^14.18.0 || ^16.10.0 || >=18.0.0}
 
   http-proxy@1.18.1:
@@ -10210,16 +10201,8 @@ packages:
     resolution: {integrity: sha512-yvkRyxmFKEOQ4pNXCmJG5AEQNlXJS5LaONXo5/cLdTZdWvsZ1ioJEonLGAosKlMWE8lwUy/bJzMjcw8az73+Fg==}
     engines: {node: '>=0.10.0'}
 
-  is-plain-obj@3.0.0:
-    resolution: {integrity: sha512-gwsOE28k+23GP1B6vFl1oVh/WOzmawBrKwo5Ev6wMKzPkaXaCDIQKzLnvsA42DRlbVTWorkgTKIviAKCWkfUwA==}
-    engines: {node: '>=10'}
-
   is-plain-object@2.0.4:
     resolution: {integrity: sha512-h5PpgXkWitc38BBMYawTYMWJHFZJVnBquFE57xFpjB8pJFiF6gZ+bU+WyI/yqXiFR5mdLsgYNaPe8uao6Uv9Og==}
-    engines: {node: '>=0.10.0'}
-
-  is-plain-object@5.0.0:
-    resolution: {integrity: sha512-VRSzKkbMm5jMDoKLbltAkFQ5Qr7VDiTFGXxYFXXowVj387GeGNOCsOH6Msy00SGZ3Fp84b1Naa1psqgcCIEP5Q==}
     engines: {node: '>=0.10.0'}
 
   is-plain-object@5.1.0:
@@ -19816,13 +19799,13 @@ snapshots:
       - typescript
       - verdaccio
 
-  '@nx/next@23.3.3(cb2b9df55abda4e015da25633a9d9c77)':
+  '@nx/next@23.3.3(791bea173c9882a5c52768f05a97e16f)':
     dependencies:
       '@babel/plugin-proposal-decorators': 7.25.9(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@nx/devkit': 23.3.3(nx@23.3.3(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
       '@nx/eslint': 23.3.3(@babel/traverse@7.29.17(supports-color@8.1.1))(@nx/jest@23.3.3(88ae8a413b6313226bfd1cd7f93e398f))(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/cli@0.8.2(@swc/core@1.16.30(@swc/helpers@0.5.24))(chokidar@4.0.3)(supports-color@8.1.1))(@swc/core@1.16.30(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(eslint@10.13.0(jiti@2.7.0)(supports-color@8.1.1))(nx@23.3.3(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))(supports-color@8.1.1)
       '@nx/js': 23.3.3(@babel/traverse@7.29.17(supports-color@8.1.1))(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/cli@0.8.2(@swc/core@1.16.30(@swc/helpers@0.5.24))(chokidar@4.0.3)(supports-color@8.1.1))(@swc/core@1.16.30(@swc/helpers@0.5.24))(nx@23.3.3(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))(supports-color@8.1.1)
-      '@nx/react': 23.3.3(c613a001e7342c8c2b88de1a8dd7cf32)
+      '@nx/react': 23.3.3(750f3fbdffd69c431027199a691f2d4d)
       '@nx/web': 23.3.3(83a0d13072fee309fbbc5f806f2dac56)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
       copy-webpack-plugin: 14.0.0(webpack@5.112.2)
@@ -19952,7 +19935,7 @@ snapshots:
       - typescript
       - verdaccio
 
-  '@nx/react@23.3.3(c613a001e7342c8c2b88de1a8dd7cf32)':
+  '@nx/react@23.3.3(750f3fbdffd69c431027199a691f2d4d)':
     dependencies:
       '@babel/preset-react': 7.26.3(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@nx/devkit': 23.3.3(nx@23.3.3(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
@@ -19968,7 +19951,7 @@ snapshots:
     optionalDependencies:
       '@nx/vite': 23.3.3(13848471a72b8bfb21e441b2be9b02bf)
       express: 5.3.0(supports-color@8.1.1)
-      http-proxy-middleware: 3.0.7(supports-color@8.1.1)
+      http-proxy-middleware: 3.0.10(supports-color@8.1.1)
     transitivePeerDependencies:
       - '@babel/core'
       - '@babel/traverse'
@@ -20097,7 +20080,7 @@ snapshots:
     optionalDependencies:
       webpack: 5.112.2(@swc/core@1.16.30(@swc/helpers@0.5.24))(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(esbuild@0.25.12)(lightningcss@1.33.0)(postcss@8.5.34)(sharp@0.35.5(@types/node@24.19.4))(svgo@4.1.0)(uglify-js@3.19.3)(webpack-cli@7.2.3)
       webpack-cli: 7.2.3(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@5.2.7)(webpack@5.112.2)
-      webpack-dev-server: 5.2.7(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(webpack-cli@7.2.3)(webpack@5.112.2)
+      webpack-dev-server: 5.2.7(supports-color@8.1.1)(webpack-cli@7.2.3)(webpack@5.112.2)
     transitivePeerDependencies:
       - '@babel/traverse'
       - '@minify-html/node'
@@ -25861,11 +25844,6 @@ snapshots:
 
   fn.name@1.1.0: {}
 
-  follow-redirects@1.16.2(debug@4.4.0(supports-color@8.1.1)):
-    optionalDependencies:
-      debug: 4.4.0(supports-color@8.1.1)
-    optional: true
-
   follow-redirects@1.16.2(debug@4.4.3(supports-color@8.1.1)):
     optionalDependencies:
       debug: 4.4.3(supports-color@8.1.1)
@@ -26501,38 +26479,16 @@ snapshots:
       - kerberos
       - supports-color
 
-  http-proxy-middleware@2.0.12(@types/express@4.17.25)(debug@4.4.3(supports-color@8.1.1)):
+  http-proxy-middleware@3.0.10(supports-color@8.1.1):
     dependencies:
       '@types/http-proxy': 1.17.15
+      debug: 4.4.3(supports-color@8.1.1)
       http-proxy: 1.18.1(debug@4.4.3(supports-color@8.1.1))
       is-glob: 4.0.3
-      is-plain-obj: 3.0.0
-      micromatch: 4.0.8
-    optionalDependencies:
-      '@types/express': 4.17.25
-    transitivePeerDependencies:
-      - debug
-
-  http-proxy-middleware@3.0.7(supports-color@8.1.1):
-    dependencies:
-      '@types/http-proxy': 1.17.15
-      debug: 4.4.0(supports-color@8.1.1)
-      http-proxy: 1.18.1(debug@4.4.0(supports-color@8.1.1))
-      is-glob: 4.0.3
-      is-plain-object: 5.0.0
+      is-plain-object: 5.1.0
       micromatch: 4.0.8
     transitivePeerDependencies:
       - supports-color
-    optional: true
-
-  http-proxy@1.18.1(debug@4.4.0(supports-color@8.1.1)):
-    dependencies:
-      eventemitter3: 4.0.7
-      follow-redirects: 1.16.2(debug@4.4.0(supports-color@8.1.1))
-      requires-port: 1.0.0
-    transitivePeerDependencies:
-      - debug
-    optional: true
 
   http-proxy@1.18.1(debug@4.4.3(supports-color@8.1.1)):
     dependencies:
@@ -26854,14 +26810,9 @@ snapshots:
 
   is-plain-obj@1.1.0: {}
 
-  is-plain-obj@3.0.0: {}
-
   is-plain-object@2.0.4:
     dependencies:
       isobject: 3.0.1
-
-  is-plain-object@5.0.0:
-    optional: true
 
   is-plain-object@5.1.0: {}
 
@@ -32736,7 +32687,7 @@ snapshots:
     optionalDependencies:
       js-yaml: 4.3.2
       json5: 2.2.3
-      webpack-dev-server: 5.2.7(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(webpack-cli@7.2.3)(webpack@5.112.2)
+      webpack-dev-server: 5.2.7(supports-color@8.1.1)(webpack-cli@7.2.3)(webpack@5.112.2)
 
   webpack-dev-middleware@7.4.6(webpack@5.112.2):
     dependencies:
@@ -32749,7 +32700,7 @@ snapshots:
     optionalDependencies:
       webpack: 5.112.2(@swc/core@1.16.30(@swc/helpers@0.5.24))(cssnano@7.1.9(postcss@8.5.34))(csso@5.0.5)(esbuild@0.25.12)(lightningcss@1.33.0)(postcss@8.5.34)(sharp@0.35.5(@types/node@24.19.4))(svgo@4.1.0)(uglify-js@3.19.3)(webpack-cli@7.2.3)
 
-  webpack-dev-server@5.2.7(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(webpack-cli@7.2.3)(webpack@5.112.2):
+  webpack-dev-server@5.2.7(supports-color@8.1.1)(webpack-cli@7.2.3)(webpack@5.112.2):
     dependencies:
       '@types/bonjour': 3.5.13
       '@types/connect-history-api-fallback': 1.5.4
@@ -32767,7 +32718,7 @@ snapshots:
       connect-history-api-fallback: 2.0.0
       express: 4.22.3(supports-color@8.1.1)
       graceful-fs: 4.2.11
-      http-proxy-middleware: 2.0.12(@types/express@4.17.25)(debug@4.4.3(supports-color@8.1.1))
+      http-proxy-middleware: 3.0.10(supports-color@8.1.1)
       ipaddr.js: 2.2.0
       launch-editor: 2.14.2
       open: 10.1.0
@@ -32784,7 +32735,6 @@ snapshots:
       webpack-cli: 7.2.3(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@5.2.7)(webpack@5.112.2)
     transitivePeerDependencies:
       - bufferutil
-      - debug
       - supports-color
       - utf-8-validate
 
