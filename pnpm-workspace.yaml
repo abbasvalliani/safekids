@@ -105,7 +105,7 @@ overrides:
   # GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f).
   'cross-spawn@>=7 <7.1.1': 7.1.2
   # http-proxy-middleware Upgrade + RST gateway crash (GHSA-hvp5-3mrg-q5hg).
-  'http-proxy-middleware@>=2 <2.0.12': 3.0.10
+  'http-proxy-middleware@>=2 <2.0.12': 3.0.11
   # webpack-dev-middleware path traversal (GHSA-g84c-rxfj-3j2c).
   'webpack-dev-middleware@>=7 <7.4.6': 7.4.6
   # websocket-driver < 0.8.3: frame-parsing DoS / memory exhaustion (8 advisories).
@@ -185,5 +185,5 @@ minimumReleaseAgeExclude:
   - node-forge@1.4.4
   # Renovate security update: tar@8.0.2
   - tar@8.0.2
-  # Renovate security update: http-proxy-middleware@3.0.10
-  - http-proxy-middleware@3.0.10
+  # Renovate security update: http-proxy-middleware@3.0.10 || 3.0.11
+  - http-proxy-middleware@3.0.10 || 3.0.11
