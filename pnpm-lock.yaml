@@ -69,7 +69,7 @@ overrides:
   '@jimp/core>phin': file:./tools/compat/phin2
   '@types/puppeteer>puppeteer': 25.12.0
   cross-spawn@>=7 <7.1.1: 7.1.2
-  http-proxy-middleware@>=2 <2.0.12: 3.0.10
+  http-proxy-middleware@>=2 <2.0.12: 3.0.11
   webpack-dev-middleware@>=7 <7.4.6: 7.4.6
   websocket-driver@<0.8.3: 0.8.3
 
@@ -611,13 +611,13 @@ importers:
         version: 23.3.3(8b0e2fdc333cb9296ec6d0a1961521c4)
       '@nx/next':
         specifier: 23.3.3
-        version: 23.3.3(791bea173c9882a5c52768f05a97e16f)
+        version: 23.3.3(ca1d518579627c72891cf105d41557e9)
       '@nx/node':
         specifier: 23.3.3
         version: 23.3.3(69d2da1cc40d620095c0abdea61a66f6)
       '@nx/react':
         specifier: 23.3.3
-        version: 23.3.3(750f3fbdffd69c431027199a691f2d4d)
+        version: 23.3.3(0ea691c253d028d61813e2fbbb6aaaaf)
       '@nx/vite':
         specifier: 23.3.3
         version: 23.3.3(13848471a72b8bfb21e441b2be9b02bf)
@@ -9847,8 +9847,8 @@ packages:
     resolution: {integrity: sha512-2NxoveTT58mjYT4n3RPTEfCZGLMbidoO8XEieXfpSYxu+PQJ1qpx4ypwH6N+uF9twBPIvRRgvkvW5HUTYWENig==}
     engines: {node: '>= 20'}
 
-  http-proxy-middleware@3.0.10:
-    resolution: {integrity: sha512-Niw9P+62tB2DuWJ/Vjxn53gAmDrRBM7hku8YRoxMFQu7pAkhITq0Dq9Uw4X/8hnAZ9kHsnDuBXKMzuN2i/RnGw==}
+  http-proxy-middleware@3.0.11:
+    resolution: {integrity: sha512-juBSCfRpbRp+Ql4DbukzTx+beBdB8nQvVej1AhvznEIMTjX/O+ReCpyb1AJtob8NCHxD5KDBkLKS2QXl2vo11A==}
     engines: {node: ^14.18.0 || ^16.10.0 || >=18.0.0}
 
   http-proxy@1.18.1:
@@ -19799,13 +19799,13 @@ snapshots:
       - typescript
       - verdaccio
 
-  '@nx/next@23.3.3(791bea173c9882a5c52768f05a97e16f)':
+  '@nx/next@23.3.3(ca1d518579627c72891cf105d41557e9)':
     dependencies:
       '@babel/plugin-proposal-decorators': 7.25.9(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@nx/devkit': 23.3.3(nx@23.3.3(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
       '@nx/eslint': 23.3.3(@babel/traverse@7.29.17(supports-color@8.1.1))(@nx/jest@23.3.3(88ae8a413b6313226bfd1cd7f93e398f))(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/cli@0.8.2(@swc/core@1.16.30(@swc/helpers@0.5.24))(chokidar@4.0.3)(supports-color@8.1.1))(@swc/core@1.16.30(@swc/helpers@0.5.24))(@zkochan/js-yaml@0.0.7)(eslint@10.13.0(jiti@2.7.0)(supports-color@8.1.1))(nx@23.3.3(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))(supports-color@8.1.1)
       '@nx/js': 23.3.3(@babel/traverse@7.29.17(supports-color@8.1.1))(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/cli@0.8.2(@swc/core@1.16.30(@swc/helpers@0.5.24))(chokidar@4.0.3)(supports-color@8.1.1))(@swc/core@1.16.30(@swc/helpers@0.5.24))(nx@23.3.3(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))(supports-color@8.1.1)
-      '@nx/react': 23.3.3(750f3fbdffd69c431027199a691f2d4d)
+      '@nx/react': 23.3.3(0ea691c253d028d61813e2fbbb6aaaaf)
       '@nx/web': 23.3.3(83a0d13072fee309fbbc5f806f2dac56)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
       copy-webpack-plugin: 14.0.0(webpack@5.112.2)
@@ -19935,7 +19935,7 @@ snapshots:
       - typescript
       - verdaccio
 
-  '@nx/react@23.3.3(750f3fbdffd69c431027199a691f2d4d)':
+  '@nx/react@23.3.3(0ea691c253d028d61813e2fbbb6aaaaf)':
     dependencies:
       '@babel/preset-react': 7.26.3(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@nx/devkit': 23.3.3(nx@23.3.3(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
@@ -19951,7 +19951,7 @@ snapshots:
     optionalDependencies:
       '@nx/vite': 23.3.3(13848471a72b8bfb21e441b2be9b02bf)
       express: 5.3.0(supports-color@8.1.1)
-      http-proxy-middleware: 3.0.10(supports-color@8.1.1)
+      http-proxy-middleware: 3.0.11(supports-color@8.1.1)
     transitivePeerDependencies:
       - '@babel/core'
       - '@babel/traverse'
@@ -26479,7 +26479,7 @@ snapshots:
       - kerberos
       - supports-color
 
-  http-proxy-middleware@3.0.10(supports-color@8.1.1):
+  http-proxy-middleware@3.0.11(supports-color@8.1.1):
     dependencies:
       '@types/http-proxy': 1.17.15
       debug: 4.4.3(supports-color@8.1.1)
@@ -32718,7 +32718,7 @@ snapshots:
       connect-history-api-fallback: 2.0.0
       express: 4.22.3(supports-color@8.1.1)
       graceful-fs: 4.2.11
-      http-proxy-middleware: 3.0.10(supports-color@8.1.1)
+      http-proxy-middleware: 3.0.11(supports-color@8.1.1)
       ipaddr.js: 2.2.0
       launch-editor: 2.14.2
       open: 10.1.0
