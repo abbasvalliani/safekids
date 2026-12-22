@@ -136,7 +136,7 @@
     "mixpanel-browser": "^2.58.0",
     "moment": "^2.30.1",
     "motion": "^14.3.0",
-    "mysql2": "^3.24.6",
+    "mysql2": "^3.25.0",
     "naughty-words": "^1.2.0",
     "nest-winston": "^2.0.0",
     "next": "16.4.6",
