@@ -189,3 +189,5 @@ minimumReleaseAgeExclude:
   - http-proxy-middleware@3.0.10 || 3.0.11
   # Renovate security update: vite@8.3.7
   - vite@8.3.7
+  # Renovate security update: mysql2@3.25.0
+  - mysql2@3.25.0
