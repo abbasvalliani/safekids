@@ -33,11 +33,11 @@ overrides:
   'fast-uri@>=3 <3.1.9': 3.1.9
   'immutable@>=5 <5.1.8': 5.1.9
   'js-yaml@>=3 <3.15.2': 3.15.2
-  'koa@>=2 <2.16.4': 2.16.4
+  'koa@>=2 <2.16.4': 3.3.1
   'lodash-es@>=4 <4.18.0': 4.18.1
   'picomatch@>=2 <2.3.2': 2.3.2
   'picomatch@>=4 <4.0.4': 4.0.7
-  'postcss-selector-parser@>=6 <6.1.5': 6.1.6
+  'postcss-selector-parser@>=6 <6.1.5': 7.1.8
   # qs: 6.16.1 is the lowest fix; 6.16.2 was already locked, so no downgrade.
   '@cypress/request>qs': 6.16.2
   'express@4>qs': 6.16.2
@@ -193,3 +193,7 @@ minimumReleaseAgeExclude:
   - mysql2@3.25.0
   # Renovate security update: axios@1.21.0
   - axios@1.21.0
+  # Renovate security update: koa@3.3.1
+  - koa@3.3.1
+  # Renovate security update: postcss-selector-parser@7.1.8
+  - postcss-selector-parser@7.1.8
