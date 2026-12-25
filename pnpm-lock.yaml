@@ -13537,8 +13537,8 @@ packages:
   rrweb-cssom@0.8.0:
     resolution: {integrity: sha512-guoltQEx+9aMf2gDZ0s62EcV8lsXR+0w8915TC3ITdn2YueuNjdAYh/levpU9nFaoChh9RUS5ZdQMrKfVEN9tw==}
 
-  rrweb-snapshot@2.0.0-alpha.18:
-    resolution: {integrity: sha512-hBHZL/NfgQX6wO1D9mpwqFu1NJPpim+moIcKhFEjVTZVRUfCln+LOugRc4teVTCISYHN8Cw5e2iNTWCSm+SkoA==}
+  rrweb-snapshot@2.4.1:
+    resolution: {integrity: sha512-n52nosGIFg/MTlo/6OddXG0roHoy+Hly4xPN90nG+I4RnMT3Um673YmuKyOru/RokZuNYGO/URz5SSKCetEqbA==}
 
   rrweb@2.0.0-alpha.13:
     resolution: {integrity: sha512-a8GXOCnzWHNaVZPa7hsrLZtNZ3CGjiL+YrkpLo0TfmxGLhjNZbWY2r7pE06p+FcjFNlgUVTmFrSJbK3kO7yxvw==}
@@ -30847,11 +30847,11 @@ snapshots:
 
   rrdom@2.0.0-alpha.18:
     dependencies:
-      rrweb-snapshot: 2.0.0-alpha.18
+      rrweb-snapshot: 2.4.1
 
   rrweb-cssom@0.8.0: {}
 
-  rrweb-snapshot@2.0.0-alpha.18:
+  rrweb-snapshot@2.4.1:
     dependencies:
       postcss: 8.5.34
 
@@ -30864,7 +30864,7 @@ snapshots:
       fflate: 0.4.9
       mitt: 3.0.1
       rrdom: 2.0.0-alpha.18
-      rrweb-snapshot: 2.0.0-alpha.18
+      rrweb-snapshot: 2.4.1
 
   rst-selector-parser@2.2.3:
     dependencies:
