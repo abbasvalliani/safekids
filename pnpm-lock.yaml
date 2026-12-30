@@ -23,7 +23,7 @@ overrides:
   protobufjs@7: 7.6.6
   proxy-addr@2: 2.0.8
   source-map-js@1: 1.2.4
-  tar@7: 8.0.5
+  tar@7: 8.2.1
   underscore@1: 1.13.8
   validator@13: 13.15.35
   '@babel/core@>=7 <7.29.6': 7.29.17
@@ -61,7 +61,7 @@ overrides:
   puppeteer-core>ws: 8.23.1
   yaml@>=2 <2.8.3: 2.8.3
   glob@>=9 <14.0.2: 14.0.7
-  minimatch@>=4 <11.0.1: 11.0.10
+  minimatch@>=4 <11.0.1: 11.0.25
   minimatch@<4: file:./tools/compat/minimatch3
   '@nx/webpack>less': 4.8.1
   metro>image-size: file:./tools/compat/image-size1
@@ -2999,6 +2999,9 @@ packages:
 
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
+
+  '@isaacs/nonrecursive-glob-match@1.1.13':
+    resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
 
   '@isaacs/ttlcache@1.4.1':
     resolution: {integrity: sha512-RQgQ4uQ+pLbqXfOmieB91ejmLwvSgv9nLx6sT6sD83s7umBypgg+OIBOBbEUiJXrfpnp9j0mRhYYdzp9uqq3lA==}
@@ -7503,6 +7506,10 @@ packages:
     resolution: {integrity: sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==}
     engines: {node: 20 || >=22}
 
+  brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
+    engines: {node: 20 || >=22}
+
   braces@3.0.3:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
     engines: {node: '>=8'}
@@ -11331,8 +11338,8 @@ packages:
   minimatch3-compat@file:tools/compat/minimatch3:
     resolution: {directory: tools/compat/minimatch3, type: directory}
 
-  minimatch@11.0.10:
-    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+  minimatch@11.0.25:
+    resolution: {integrity: sha512-Oru0C4Ixg+f5WOkcNlaA3a3ZSsLFuCcAlQ0WLA38XtPK55REJF5HwH2nU/c2uCwdDf4vpzrXsYQ/Bx4oigVlVA==}
     engines: {node: 20 || >=22}
 
   minimatch@11.0.8:
@@ -17595,7 +17602,7 @@ snapshots:
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3(supports-color@8.1.1)
-      minimatch: 11.0.10
+      minimatch: 11.0.25
     transitivePeerDependencies:
       - supports-color
 
@@ -18152,6 +18159,8 @@ snapshots:
     optional: true
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
+
+  '@isaacs/nonrecursive-glob-match@1.1.13': {}
 
   '@isaacs/ttlcache@1.4.1': {}
 
@@ -19258,7 +19267,7 @@ snapshots:
       cli-table3: 0.6.5
       commander: 15.0.0
       jsonc-parser: 3.3.1
-      minimatch: 11.0.10
+      minimatch: 11.0.25
       node-emoji: 2.2.0
       ora: 9.4.1
       tsconfig-paths: 4.2.0
@@ -19590,7 +19599,7 @@ snapshots:
   '@nx/devkit@23.3.3(nx@23.3.3(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))':
     dependencies:
       ejs: 5.0.1
-      minimatch: 11.0.10
+      minimatch: 11.0.25
       nx: 23.3.3(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))
       semver: 7.8.5
       tslib: 2.8.1
@@ -19681,7 +19690,7 @@ snapshots:
       jest-resolve: 30.5.1
       jest-util: 30.5.1
       jsonc-parser: 3.3.1
-      minimatch: 11.0.10
+      minimatch: 11.0.25
       picocolors: 1.1.1
       resolve.exports: 2.0.3
       semver: 7.8.5
@@ -19927,7 +19936,7 @@ snapshots:
       '@nx/js': 23.3.3(@babel/traverse@7.29.17(supports-color@8.1.1))(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/cli@0.8.2(@swc/core@1.16.30(@swc/helpers@0.5.24))(chokidar@4.0.3)(supports-color@8.1.1))(@swc/core@1.16.30(@swc/helpers@0.5.24))(nx@23.3.3(@swc-node/register@1.12.1(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))(supports-color@8.1.1)
       '@nx/web': 23.3.3(34e5f0e5f70ff52bccffe5c1a9ba1516)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
-      minimatch: 11.0.10
+      minimatch: 11.0.25
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       semver: 7.8.5
@@ -21280,7 +21289,7 @@ snapshots:
       '@swc/counter': 0.1.3
       '@xhmikosr/bin-wrapper': 14.5.2(supports-color@8.1.1)
       commander: 8.3.0
-      minimatch: 11.0.10
+      minimatch: 11.0.25
       piscina: 4.9.4
       semver: 7.8.5
       slash: 3.0.0
@@ -21874,7 +21883,7 @@ snapshots:
       '@typescript-eslint/types': 8.71.2
       '@typescript-eslint/visitor-keys': 8.71.2
       debug: 4.4.3(supports-color@8.1.1)
-      minimatch: 11.0.10
+      minimatch: 11.0.25
       semver: 7.8.5
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -23522,6 +23531,10 @@ snapshots:
   bowser@2.15.0: {}
 
   brace-expansion@5.0.12:
+    dependencies:
+      balanced-match: 4.0.4
+
+  brace-expansion@5.1.6:
     dependencies:
       balanced-match: 4.0.4
 
@@ -25302,7 +25315,7 @@ snapshots:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
-      minimatch: 11.0.10
+      minimatch: 11.0.25
       natural-compare: 1.4.0
       optionator: 0.9.4
     optionalDependencies:
@@ -25698,7 +25711,7 @@ snapshots:
 
   filelist@1.0.4:
     dependencies:
-      minimatch: 11.0.10
+      minimatch: 11.0.25
 
   filename-reserved-regex@4.1.0: {}
 
@@ -28287,12 +28300,12 @@ snapshots:
 
   minimatch3-compat@file:tools/compat/minimatch3:
     dependencies:
-      minimatch: 11.0.10
+      minimatch: 11.0.25
 
-  minimatch@11.0.10:
+  minimatch@11.0.25:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.0.12
+      '@isaacs/nonrecursive-glob-match': 1.1.13
+      brace-expansion: 5.1.6
 
   minimatch@11.0.8:
     dependencies:
@@ -28673,7 +28686,7 @@ snapshots:
       lines-and-columns: 2.0.3
       log-symbols: 4.1.0
       mimic-fn: 2.1.0
-      minimatch: 11.0.10
+      minimatch: 11.0.25
       minimist: 1.2.8
       npm-run-path: 4.0.1
       once: 1.4.0
@@ -31954,7 +31967,7 @@ snapshots:
     dependencies:
       '@istanbuljs/schema': 0.1.3
       glob: 14.0.7
-      minimatch: 11.0.10
+      minimatch: 11.0.25
 
   text-decoder@1.2.3:
     dependencies:
